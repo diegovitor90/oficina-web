@@ -1,114 +1,108 @@
-# Oficina Web
+# Oficina Web (Repair Shop Web)
 
-Sistema web para gerenciamento de oficinas mecânicas, desenvolvido com Django.
+English | [Português](README.pt-BR.md)
 
-## Funcionalidades
+Web system for managing car repair shops, built with Django.
 
-- Cadastro e gerenciamento de clientes
-- Cadastro e gerenciamento de veículos
-- Cadastro de mecânicos
-- Cadastro de fornecedores
-- Controle de peças e estoque
-- Cadastro de serviços
-- Ordens de serviço
-- Controle financeiro
-- Relatórios
-- Área administrativa do Django
+## Features
 
-## Tecnologias
+- Customer registration and management
+- Vehicle registration and management
+- Mechanic registration
+- Supplier registration
+- Parts and stock control
+- Service registration
+- Work orders
+- Financial control
+- Reports
+- Django admin area
+
+## Technologies
 
 - Python
 - Django
 - Django REST Framework
 - SQLite
-- HTML e CSS
+- HTML and CSS
 
-## Como executar o projeto
+## Running the project
 
-### 1. Clone o repositório
+### 1. Clone the repository
 
 ```bash
 git clone https://github.com/diegovitor90/oficina-web.git
 cd oficina-web
 ```
 
-### 2. Crie e ative o ambiente virtual
+### 2. Create and activate the virtual environment
 
-No Windows PowerShell:
+On Windows PowerShell:
 
 ```powershell
 python -m venv venv
 .\venv\Scripts\Activate.ps1
 ```
 
-No Linux ou macOS:
+On Linux or macOS:
 
 ```bash
 python3 -m venv venv
 source venv/bin/activate
 ```
 
-### 3. Instale as dependências
+### 3. Install the dependencies
 
 ```bash
-pip install django djangorestframework
+pip install django djangorestframework django-jazzmin
 ```
 
-### 4. Execute as migrações
+### 4. Run the migrations
 
 ```bash
 python manage.py migrate
 ```
 
-### 5. Crie um usuário administrador
+### 5. Create an administrator
 
 ```bash
 python manage.py createsuperuser
 ```
 
-Informe o nome de usuário, e-mail e senha quando solicitado.
+Enter the username, email and password when asked.
 
-### 6. Inicie o servidor
+### 6. Start the server
 
 ```bash
 python manage.py runserver
 ```
 
-Acesse o sistema em:
+Open the system at `http://127.0.0.1:8000/`. The admin panel is at `http://127.0.0.1:8000/admin/`.
 
-```text
-http://127.0.0.1:8000/
-```
+## Main routes
 
-O painel administrativo está disponível em:
+| Route | Area |
+| --- | --- |
+| `/clientes/` | Customers |
+| `/veiculos/` | Vehicles |
+| `/mecanicos/` | Mechanics |
+| `/pecas/` | Parts |
+| `/servicos/` | Services |
+| `/fornecedores/` | Suppliers |
+| `/estoque/` | Stock |
+| `/ordens-servico/` | Work orders |
+| `/financeiro/` | Finance |
+| `/relatorios/` | Reports |
+| `/admin/` | Django admin |
 
-```text
-http://127.0.0.1:8000/admin/
-```
+## Running the tests
 
-## Rotas principais
-
-- `/clientes/`
-- `/veiculos/`
-- `/mecanicos/`
-- `/pecas/`
-- `/servicos/`
-- `/fornecedores/`
-- `/estoque/`
-- `/ordens-servico/`
-- `/financeiro/`
-- `/relatorios/`
-- `/admin/`
-
-## Executando os testes
-
-Para executar todos os testes:
+To run all tests:
 
 ```bash
 python manage.py test
 ```
 
-Para testar um app específico:
+To test a single app:
 
 ```bash
 python manage.py test cliente
@@ -116,13 +110,15 @@ python manage.py test mecanicos
 python manage.py test veiculos
 ```
 
-## Verificação do projeto
+## Checking the project
 
 ```bash
 python manage.py check
 ```
 
-## Estrutura do projeto
+## Project structure
+
+App folders keep their Portuguese names; the routes table gives the translations.
 
 ```text
 oficina_web/
@@ -142,10 +138,10 @@ oficina_web/
 └── README.md
 ```
 
-## Observações
+## Notes
 
-O banco de dados SQLite e o ambiente virtual local não devem ser enviados para o GitHub. Eles já estão configurados no arquivo `.gitignore`.
+The SQLite database and the local virtual environment should not be pushed to GitHub. Both are already listed in `.gitignore`.
 
-## Autor
+## Author
 
 Diego Vitor
